@@ -1010,3 +1010,22 @@ footer {
     font-size: 13px;
     color: var(--texte-pale);
 }
+/* ---------- Cartes de projet avec plusieurs liens (ex. DeviNet) ---------- */
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.card-links .card-link {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.project-card .demo-note {
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--texte-pale);
+}
