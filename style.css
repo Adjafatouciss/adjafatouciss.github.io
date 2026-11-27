@@ -1010,22 +1010,22 @@ footer {
     font-size: 13px;
     color: var(--texte-pale);
 }
-/* ---------- Cartes de projet avec plusieurs liens (ex. DeviNet) ---------- */
-.card-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
+/* ---------- Boutons dans les cartes de projet (ex. DeviNet) ---------- */
+.project-card .card-buttons {
     margin-top: auto;
-    padding-top: 18px;
+    padding-top: 22px;
 }
 
-.card-links .card-link {
-    margin-top: 0;
-    padding-top: 0;
+/* ---------- Compte de démonstration : plus lisible ---------- */
+.demo-note,
+.project-card p.demo-note {
+    margin-top: 14px;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--texte-doux);
 }
 
-.project-card .demo-note {
-    margin-top: 6px;
-    font-size: 13px;
-    color: var(--texte-pale);
+.demo-note strong {
+    color: var(--rose-fonce);
+    font-weight: 600;
 }
