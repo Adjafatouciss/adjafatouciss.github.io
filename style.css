@@ -1029,3 +1029,10 @@ footer {
     color: var(--rose-fonce);
     font-weight: 600;
 }
+
+/* ---------- Capture d'écran dans une carte de projet (ex. DeviNet) ---------- */
+.project-card .card-preview {
+    margin-bottom: 22px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(90, 40, 80, 0.15);
+}
